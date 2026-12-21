@@ -1,9 +1,9 @@
 [project]
 name = "pyrobotstructural"
-version = "0.1.0"
+version = "0.1.1"
 description = "Unofficial Python wrapper for Autodesk Robot Structural Analysis Professional"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.11"
 license = {text = "MIT"}
 authors = [
     {name = "m-wolin"},
@@ -16,6 +16,9 @@ classifiers = [
     "License :: OSI Approved :: MIT License",
     "Operating System :: Microsoft :: Windows",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
     "Topic :: Scientific/Engineering",
 ]
