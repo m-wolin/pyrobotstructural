@@ -4,7 +4,7 @@
 
 - **Windows** (Robot Structural Analysis Professional is Windows-only)
 - **Autodesk Robot Structural Analysis Professional** 2018 or later
-- **Python 3.14+**
+- **Python 3.11+**
 
 ## Installation
 

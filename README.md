@@ -16,7 +16,7 @@ Feel free to suggest improvements or report an issue.
 
 - Windows
 - Autodesk Robot Structural Analysis Professional (2018 or later, although any version should work)
-- Python 3.14+
+- Python 3.11+
 
 ## Installation
 
